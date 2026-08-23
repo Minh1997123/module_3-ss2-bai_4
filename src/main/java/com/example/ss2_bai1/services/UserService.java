@@ -21,4 +21,5 @@ public class UserService {
     public List<User> findAllUser (){
         return  userRepository.findAll();
     }
+    public  boolean findById(Integer id){ return  userRepository.findById(id);}
 }

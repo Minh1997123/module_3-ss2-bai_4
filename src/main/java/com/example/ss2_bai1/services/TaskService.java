@@ -20,4 +20,5 @@ public class TaskService {
     public List<Task> findAllTasks (){
         return  taskRepository.findAll();
     }
+    public void  createdTask ( Task newTask ){ taskRepository.createdTask(newTask);}
 }

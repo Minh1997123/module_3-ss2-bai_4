@@ -5,9 +5,9 @@ public class Task {
     private String title;
     private String description;
     private String priority;
-    private String assignedTo;
+    private Integer assignedTo;
 
-    public Task(Integer id, String title, String description, String priority, String assignedTo) {
+    public Task(Integer id, String title, String description, String priority, Integer assignedTo) {
         this.id = id;
         this.title = title;
         this.description = description;
@@ -47,11 +47,11 @@ public class Task {
         this.priority = priority;
     }
 
-    public String getAssignedTo() {
+    public Integer getAssignedTo() {
         return assignedTo;
     }
 
-    public void setAssignedTo(String assignedTo) {
+    public void setAssignedTo(Integer assignedTo) {
         this.assignedTo = assignedTo;
     }
 }
